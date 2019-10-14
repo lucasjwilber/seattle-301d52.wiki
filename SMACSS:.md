@@ -1,5 +1,3 @@
-Welcome to the seattle-301d52 wiki!
-
 SMACSS:
 
 * What is SMACSS?
